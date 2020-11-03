@@ -26,6 +26,9 @@ SELECT Issues.[Opened By], Customer.[Phone Number], Issues.Resolution
 FROM Issues LEFT JOIN Customer ON Issues.[First Name] = Customer.[First Name]
 WHERE (((Issues.[Opened By])="Ricky"));
 
+### Unresolved Issue Tickets
+My next entry allowed the database to pull all unresolved orders for further investigation. 
+
 
 
 
