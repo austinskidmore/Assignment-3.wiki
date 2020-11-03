@@ -27,7 +27,17 @@ FROM Issues LEFT JOIN Customer ON Issues.[First Name] = Customer.[First Name]
 WHERE (((Issues.[Opened By])="Ricky"));
 
 ### Unresolved Issue Tickets
-My next entry allowed the database to pull all unresolved orders for further investigation. 
+My next entry allowed the database to pull all unresolved orders for further investigation. The SQL would display the customers name and phone number from the customer table and how the unresolved issue was plan to be resolved under the resolution section. 
+![](https://raw.githubusercontent.com/austinskidmore/Assignment-3/main/Unresolved%20orders.PNG)
+
+## My SQL Code-
+SELECT Customer.[First Name], Issues.Resolution, Issues.Notes, Customer.[Phone Number]
+FROM Issues LEFT JOIN Customer ON Issues.[First Name] = Customer.[First Name]
+WHERE (((Issues.Notes)="Unresolved"));
+
+### Wrong Order Issue Tickets
+My last query pulled the info from the tables to allow the user to be given all of the wrong orders as well as the customers name and their order ID number. 
+
 
 
 
