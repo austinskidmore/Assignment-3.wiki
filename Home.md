@@ -11,7 +11,21 @@ I started off by creating a database file with two tables compromised of hypothe
 
 I then created a query that pulled a customer based on if they lived within the 417 area code of Missouri. The query displays the customers name, phone number and state from the customer table and their issue with the product from the issue table. This example would allow to see what type of issues are occurring with a product within a certain region. 
 
+## My SQL Code-
+SELECT Customer.[First Name], Customer.[Phone Number], Customer.State, Issues_1.Issue
+FROM Issues AS Issues_1 RIGHT JOIN Customer ON Issues_1.[First Name] = Customer.[First Name]
+WHERE (((Customer.[Phone Number]) Like ("*417*")) AND ((Customer.State) In ("Missouri")));
+
 ### Finding Issue Tickets Opened By a Single Employee
+![](https://raw.githubusercontent.com/austinskidmore/Assignment-3/main/Tickets%20Opened%20By%20Ricky.PNG)
+
+This allowed to see all the support tickets opened by a single employee within the company. You would be displayed with all the support tickets opened by Ricky, the phone number of the customers, and how Ricky resolved the issue. This example of a query could be used to see how Ricky most often solved issues or to call customers to see if Ricky's customer service was satisfactory.
+
+## MY SQL Code-
+SELECT Issues.[Opened By], Customer.[Phone Number], Issues.Resolution
+FROM Issues LEFT JOIN Customer ON Issues.[First Name] = Customer.[First Name]
+WHERE (((Issues.[Opened By])="Ricky"));
+
 
 
 
