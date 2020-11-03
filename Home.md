@@ -1,5 +1,22 @@
 Welcome to the Assignment-3 wiki!
 # MS Access Database Creation and using SQL queries to return results
+## Abstract
+SQL queries can be used to pull specific data from tables in order to find patterns or certain occurounces. 
+
+## Intro
+In this wiki I will go over how I used MS Access to create a database file containing two tables and used queries within them.
+
+##  What is the project about
+Creating a database file and using SQL
+##  Motivation
+To get a better understanding of SQL and MS Access
+##  Problem Statement
+How can I use MS Access within database files to create queries. 
+
+## Methodology
+Gaining a better understanding of the SQL language 
+
+# Results
 ## Creating a database file
 I started off by creating a database file with two tables compromised of hypothetical customers and customers with issues with their orders. The customer table would give the customers ID Number, First Name, Last Name, Address, Age, Phone Number, Date of Birth, and State. The issue table would give the customer issue ticket numbers, their issue with the product, the customer support representative designated to help, the resolution, any notes, and the customers first name. 
 ![](https://raw.githubusercontent.com/austinskidmore/Assignment-3/main/Customer%20Table.PNG)
@@ -37,6 +54,21 @@ WHERE (((Issues.Notes)="Unresolved"));
 
 ### Wrong Order Issue Tickets
 My last query pulled the info from the tables to allow the user to be given all of the wrong orders as well as the customers name and their order ID number. 
+
+![](https://raw.githubusercontent.com/austinskidmore/Assignment-3/main/Wrong%20Orders.PNG)
+
+## My SQL Code-
+SELECT Customer.[First Name], Issues.Issue, Customer.ID
+FROM Issues LEFT JOIN Customer ON Issues.[First Name] = Customer.[First Name]
+WHERE (((Issues.Issue)="Wrong Order"));
+
+# Conclusion 
+I gained lots of knowledge on how to navigate MS Access and how to use SQL.
+
+## Future Work
+Get into more advanced queries and being able to better create the databases and tables within to do more advanced things. 
+
+
 
 
 
